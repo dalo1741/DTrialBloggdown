@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aimo Avstämning – STP-intäkter</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1b2430;--mut:#6b7686;--line:#e3e7ee;--ok:#1f8f5f;--warn:#c27a00;--bad:#c93a3a;--acc:#2b5fd9}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:16px 24px;background:#fff;border-bottom:1px solid var(--line)}h1{margin:0;font-size:18px}header p{margin:2px 0 0;color:var(--mut)}
+main{max-width:1200px;margin:0 auto;padding:20px 24px;display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+.row{display:flex;gap:16px;flex-wrap:wrap;align-items:end}label{display:grid;gap:4px;font-size:12px;color:var(--mut)}
+input,select,textarea{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}
+button{font:inherit;padding:7px 14px;border-radius:6px;border:1px solid var(--line);background:#fff;cursor:pointer}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff}button:hover{filter:brightness(.96)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpi{border:1px solid var(--line);border-radius:8px;padding:10px 12px}.kpi b{display:block;font-size:20px}.kpi span{color:var(--mut);font-size:12px}
+.kpi.ok b{color:var(--ok)}.kpi.warn b{color:var(--warn)}.kpi.bad b{color:var(--bad)}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;color:#fff}
+.matchad,.matchad_avgift{background:var(--ok)}.matchad_osaker{background:var(--warn)}.avvikelse,.omatchad{background:var(--bad)}
+.tabs{display:flex;gap:4px;margin-bottom:10px;flex-wrap:wrap}.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hint{color:var(--mut);font-size:12px}textarea{width:100%;height:90px;font-family:ui-monospace,monospace;font-size:12px}
+.hide{display:none}
+</style></head><body>
+<header><h1>Avstämning: STP-intäkter mot bank/utbetalning</h1>
+<p>All matchning körs lokalt i webbläsaren. Ingen data skickas vidare.</p></header>
+<main>
+<section class="card">
+  <div class="tabs" id="srcTabs"><button data-s="sample" class="on">Exempeldata</button><button data-s="csv">Filer (CSV)</button><button data-s="api">API</button></div>
+  <div id="src-csv" class="hide"><div class="row">
+    <label>Intäkter (A) – kolumner: id;ref;payoutref;datum;belopp;valuta<input type="file" id="fA" accept=".csv,.txt"></label>
+    <label>Bank/utbetalning (B) – kolumner: id;ref;datum;belopp;valuta<input type="file" id="fB" accept=".csv,.txt"></label></div></div>
+  <div id="src-api" class="hide"><div class="row">
+    <label>URL intäkter<input id="uA" size="40" placeholder="https://…/revenue"></label>
+    <label>URL bank<input id="uB" size="40" placeholder="https://…/bank"></label></div>
+    <p class="hint">Mall: fältmappningen i <code>adapters.js</code> (fromAPI) anpassas när API-specen finns. API:t måste tillåta CORS.</p></div>
+  <div class="row" style="margin-top:12px">
+    <label>Beloppstolerans<input id="tol" type="number" step="0.01" value="0.01" style="width:90px"></label>
+    <label>Avgiftstolerans %<input id="fee" type="number" step="0.1" value="0" style="width:90px"></label>
+    <label>Datumfönster (dagar)<input id="win" type="number" value="3" style="width:90px"></label>
+    <label><span>Fuzzy-matchning</span><select id="fuzzy"><option value="1">På</option><option value="0">Av</option></select></label>
+    <button class="p" id="run">Kör avstämning</button><button id="exp" class="hide">Exportera CSV</button>
+  </div>
+</section>
+<section id="out" class="hide">
+  <div class="card"><div class="kpis" id="kpis"></div></div>
+  <div class="card" style="margin-top:16px"><div class="tabs" id="tabs"></div><div id="tbl"></div></div>
+</section>
+</main>
+<script src="engine.js"></script><script src="sample.js"></script><script src="adapters.js"></script>
+<script>
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('sv-SE',{minimumFractionDigits:2,maximumFractionDigits:2});
+const LABEL={matchad:'Matchad',matchad_avgift:'Matchad (avgift)',matchad_osaker:'Osäker match',avvikelse:'Avvikelse'};
+let src='sample',res=null,view='avvikelse';
+document.querySelectorAll('#srcTabs button').forEach(b=>b.onclick=()=>{src=b.dataset.s;
+  document.querySelectorAll('#srcTabs button').forEach(x=>x.classList.toggle('on',x===b));
+  $('src-csv').classList.toggle('hide',src!=='csv');$('src-api').classList.toggle('hide',src!=='api');});
+const readFile=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsText(f)});
+async function load(){
+  if(src==='sample')return SAMPLE;
+  if(src==='csv'){if(!$('fA').files[0]||!$('fB').files[0])throw new Error('Välj båda filerna');
+    return Adapters.fromCSV(await readFile($('fA').files[0]),await readFile($('fB').files[0]));}
+  return Adapters.fromAPI({revenueUrl:$('uA').value,bankUrl:$('uB').value});
+}
+$('run').onclick=async()=>{try{
+  const d=await load();
+  res=Engine.reconcile(d.A,d.B,{amountTolerance:+$('tol').value,feeTolerancePct:+$('fee').value,dateWindowDays:+$('win').value,useFuzzy:$('fuzzy').value==='1'});
+  render();}catch(e){alert('Fel: '+e.message)}};
+function render(){
+  const s=res.summary;$('out').classList.remove('hide');$('exp').classList.remove('hide');
+  const k=(l,v,c='')=>`<div class="kpi ${c}"><b>${v}</b><span>${l}</span></div>`;
+  $('kpis').innerHTML=k('Intäkter (A)',fmt(s.totalA))+k('Bank (B)',fmt(s.totalB))+k('Total differens',fmt(s.totalDiff),Math.abs(s.totalDiff)<0.005?'ok':'bad')+
+   k('Matchade',s.matchat,'ok')+k('Osäkra matcher',s.osakra,s.osakra?'warn':'ok')+k('Avvikelser',`${s.avvikelser} (${fmt(s.avvikelseBelopp)})`,s.avvikelser?'bad':'ok')+
+   k('Omatchade intäkter',`${s.omatchadA} (${fmt(s.omatchatBeloppA)})`,s.omatchadA?'bad':'ok')+k('Omatchad bank',`${s.omatchadB} (${fmt(s.omatchatBeloppB)})`,s.omatchadB?'bad':'ok');
+  const tabs=[['avvikelse','Avvikelser'],['matchad_osaker','Osäkra'],['omatchadA','Omatchade intäkter'],['omatchadB','Omatchad bank'],['matchad','Matchade'],['alla','Alla matcher']];
+  $('tabs').innerHTML=tabs.map(([v,l])=>`<button data-v="${v}" class="${v===view?'on':''}">${l}</button>`).join('');
+  $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{view=b.dataset.v;render()});
+  const ms=f=>res.matches.filter(f);
+  const mrow=m=>`<tr><td><span class="tag ${m.status}">${LABEL[m.status]}</span></td><td>${m.rule}</td><td>${m.a.map(x=>x.ref).join(', ')}</td><td>${m.b.map(x=>x.ref).join(', ')}</td><td class="n">${fmt(m.sumA)}</td><td class="n">${fmt(m.sumB)}</td><td class="n">${fmt(m.diff)}</td></tr>`;
+  const mhead='<tr><th>Status</th><th>Regel</th><th>Intäkter (A)</th><th>Bank (B)</th><th class="n">Summa A</th><th class="n">Summa B</th><th class="n">Diff</th></tr>';
+  const urow=t=>x=>`<tr><td><span class="tag omatchad">Omatchad</span></td><td>${x.ref}</td><td>${x.date}</td><td class="n">${fmt(x.amount)}</td><td>${x.currency}</td></tr>`;
+  const uhead='<tr><th>Status</th><th>Referens</th><th>Datum</th><th class="n">Belopp</th><th>Valuta</th></tr>';
+  let h;
+  if(view==='omatchadA')h=uhead+res.unmatchedA.map(urow()).join('');
+  else if(view==='omatchadB')h=uhead+res.unmatchedB.map(urow()).join('');
+  else h=mhead+ms(m=>view==='alla'||(view==='matchad'?(m.status==='matchad'||m.status==='matchad_avgift'):m.status===view)).map(mrow).join('');
+  $('tbl').innerHTML=`<table>${h}</table>`;
+}
+$('exp').onclick=()=>{
+  const rows=[['status','regel','intakter_ref','bank_ref','summa_a','summa_b','diff']];
+  res.matches.forEach(m=>rows.push([LABEL[m.status],m.rule,m.a.map(x=>x.ref).join('|'),m.b.map(x=>x.ref).join('|'),m.sumA,m.sumB,m.diff]));
+  res.unmatchedA.forEach(x=>rows.push(['Omatchad intäkt','',x.ref,'',x.amount,'',x.amount]));
+  res.unmatchedB.forEach(x=>rows.push(['Omatchad bank','','',x.ref,'',x.amount,-x.amount]));
+  const csv=rows.map(r=>r.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(';')).join('\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv'}));a.download='avstamning.csv';a.click();
+};
+</script></body></html>
