@@ -1,1 +1,4 @@
-{ "id": "id", "ref": "ref", "payoutRef": "payoutref", "date": "datum", "amount": "belopp", "currency": "valuta" }
+{
+  "revenue": { "id": "id", "ref": "ref", "payoutRef": "payoutref", "date": "datum", "amount": "belopp", "currency": "valuta" },
+  "bank":    { "id": "id", "ref": "ref", "date": "datum", "amount": "belopp", "currency": "valuta" }
+}

@@ -29,20 +29,23 @@ def map_rows(rows, mp):
     for i, r in enumerate(rows):
         out.append({
             "id": str(r.get(mp["id"], f"A{i+1}")), "ref": str(r.get(mp["ref"], "")),
-            "payoutRef": str(r.get(mp.get("payoutRef", ""), "") or ""),
+            "payoutRef": str(r.get(mp["payoutRef"], "") or "") if "payoutRef" in mp else "",
             "date": to_iso(r[mp["date"]]), "amount": float(r[mp["amount"]]),
             "currency": str(r.get(mp.get("currency", ""), "") or "SEK"),
         })
     return out
 
 
-def fetch_revenue(d_from, d_to, fetch=None):
+def fetch_side(side, d_from, d_to, fetch=None):
+    """side: 'revenue' (A) eller 'bank' (B). Läser netsuite/stp_<side>.sql och mapping.json."""
+    if side not in ("revenue", "bank"):
+        raise ValueError("okänd sida")
     if not (DATE.match(d_from) and DATE.match(d_to)):
         raise ValueError("Datum måste vara YYYY-MM-DD")
-    with open(os.path.join(HERE, "netsuite", "stp_revenue.sql"), encoding="utf-8") as f:
+    with open(os.path.join(HERE, "netsuite", f"stp_{side}.sql"), encoding="utf-8") as f:
         sql = f.read().replace("{from}", d_from).replace("{to}", d_to)
     with open(os.path.join(HERE, "netsuite", "mapping.json"), encoding="utf-8") as f:
-        mp = json.load(f)
+        mp = json.load(f)[side]
     if fetch is None:
         import run_suiteql_query as ns
         fetch = lambda q: ns.fetch_rows(ns.get_auth(), q)
@@ -55,11 +58,11 @@ class Handler(SimpleHTTPRequestHandler):
 
     def do_GET(self):
         u = urlparse(self.path)
-        if u.path != "/api/netsuite/revenue":
+        if u.path != "/api/netsuite/data":
             return super().do_GET()
         q = parse_qs(u.query)
         try:
-            body, code = {"A": fetch_revenue(q.get("from", [""])[0], q.get("to", [""])[0])}, 200
+            body, code = {side_key: fetch_side(side, q.get("from", [""])[0], q.get("to", [""])[0]) for side, side_key in (("revenue", "A"), ("bank", "B"))}, 200
         except Exception as e:  # visas i UI:t
             body, code = {"error": str(e)}, 500
         data = json.dumps(body).encode()
