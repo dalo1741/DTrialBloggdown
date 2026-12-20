@@ -39,12 +39,13 @@
     // Regel 1: gruppmatch via payoutRef (många intäkter -> en utbetalning)
     const byPayout = new Map();
     A.forEach(a => { if (a.payoutRef) (byPayout.get(a.payoutRef) || byPayout.set(a.payoutRef, []).get(a.payoutRef)).push(a); });
-    const bByRef = new Map(B.map(b => [b.ref, b]));
-    for (const [pref, group] of byPayout) {
-      const b = bByRef.get(pref);
-      if (!b || usedB.has(b.id)) continue;
+    const bByRefAll = new Map();
+    B.forEach(b => { if (b.ref) (bByRefAll.get(b.ref) || bByRefAll.set(b.ref, []).get(b.ref)).push(b); });
+    for (const [pref, group] of byPayout) {            // betalning + avgifter med samma ref summeras
+      const bs = (bByRefAll.get(pref) || []).filter(b => !usedB.has(b.id));
+      if (!bs.length) continue;
       const sumA = round2(group.reduce((s, x) => s + x.amount, 0));
-      add('R1 Utbetalningsreferens', group, [b], classify(sumA, b.amount));
+      add('R1 Utbetalningsreferens', group, bs, classify(sumA, round2(bs.reduce((s, x) => s + x.amount, 0))));
     }
 
     // Regel 2: 1:1 på exakt referens
@@ -81,10 +82,31 @@
       avvikelser: matches.filter(m => m.status === 'avvikelse').length,
       omatchadA: unmatchedA.length, omatchadB: unmatchedB.length,
       omatchatBeloppA: sum(unmatchedA), omatchatBeloppB: sum(unmatchedB),
+      avgifterB: sum(B.filter(b => b.kind === 'fee')),
       avvikelseBelopp: round2(matches.filter(m => m.status === 'avvikelse').reduce((s, m) => s + m.diff, 0))
     };
     return { matches, unmatchedA, unmatchedB, summary, options: o };
   }
 
-  return { reconcile, DEFAULTS };
+  /* Avstämning per clearingkonto. A = bokförd försäljning (debet clearing, netto efter reversals),
+   * B = avräkning (kredit clearing: betalningar + avgifter). Saldo = A - B ska vara 0. */
+  function reconcileByAccount(A, B, opts) {
+    const accts = [...new Set([...A, ...B].map(x => x.account || ''))].sort();
+    const all = { matches: [], unmatchedA: [], unmatchedB: [], accounts: [] };
+    for (const acc of accts) {
+      const r = reconcile(A.filter(x => (x.account || '') === acc), B.filter(x => (x.account || '') === acc), opts);
+      r.matches.forEach(m => m.account = acc); r.unmatchedA.forEach(x => all.unmatchedA.push(x)); r.unmatchedB.forEach(x => all.unmatchedB.push(x));
+      all.matches.push(...r.matches);
+      const reversals = round2(A.filter(x => (x.account || '') === acc && x.amount < 0).reduce((s, x) => s + x.amount, 0));
+      all.accounts.push(Object.assign({ account: acc, reversals }, r.summary, { saldo: r.summary.totalDiff }));
+    }
+    const sumK = k => round2(all.accounts.reduce((s, a) => s + a[k], 0));
+    const cnt = k => all.accounts.reduce((s, a) => s + a[k], 0);
+    all.summary = { totalA: sumK('totalA'), totalB: sumK('totalB'), totalDiff: sumK('totalDiff'), matchat: cnt('matchat'), osakra: cnt('osakra'),
+      avvikelser: cnt('avvikelser'), omatchadA: cnt('omatchadA'), omatchadB: cnt('omatchadB'), omatchatBeloppA: sumK('omatchatBeloppA'),
+      omatchatBeloppB: sumK('omatchatBeloppB'), avvikelseBelopp: sumK('avvikelseBelopp'), avgifterB: sumK('avgifterB') };
+    return all;
+  }
+
+  return { reconcile, reconcileByAccount, DEFAULTS };
 });

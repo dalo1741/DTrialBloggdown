@@ -48,6 +48,7 @@ th{font-size:12px;color:var(--mut);font-weight:600}td.n,th.n{text-align:right;fo
 </section>
 <section id="out" class="hide">
   <div class="card"><div class="kpis" id="kpis"></div></div>
+  <div class="card" style="margin-top:16px"><b>Per clearingkonto</b><div id="accts" style="margin-top:8px"></div></div>
   <div class="card" style="margin-top:16px"><div class="tabs" id="tabs"></div><div id="tbl"></div></div>
 </section>
 </main>
@@ -71,7 +72,7 @@ async function load(){
 }
 $('run').onclick=async()=>{try{
   const d=await load();
-  res=Engine.reconcile(d.A,d.B,{amountTolerance:+$('tol').value,feeTolerancePct:+$('fee').value,dateWindowDays:+$('win').value,useFuzzy:$('fuzzy').value==='1'});
+  res=Engine.reconcileByAccount(d.A,d.B,{amountTolerance:+$('tol').value,feeTolerancePct:+$('fee').value,dateWindowDays:+$('win').value,useFuzzy:$('fuzzy').value==='1'});
   render();}catch(e){alert('Fel: '+e.message)}};
 function render(){
   const s=res.summary;$('out').classList.remove('hide');$('exp').classList.remove('hide');
@@ -79,14 +80,17 @@ function render(){
   $('kpis').innerHTML=k('Intäkter (A)',fmt(s.totalA))+k('Bank (B)',fmt(s.totalB))+k('Total differens',fmt(s.totalDiff),Math.abs(s.totalDiff)<0.005?'ok':'bad')+
    k('Matchade',s.matchat,'ok')+k('Osäkra matcher',s.osakra,s.osakra?'warn':'ok')+k('Avvikelser',`${s.avvikelser} (${fmt(s.avvikelseBelopp)})`,s.avvikelser?'bad':'ok')+
    k('Omatchade intäkter',`${s.omatchadA} (${fmt(s.omatchatBeloppA)})`,s.omatchadA?'bad':'ok')+k('Omatchad bank',`${s.omatchadB} (${fmt(s.omatchatBeloppB)})`,s.omatchadB?'bad':'ok');
+  const nf=v=>fmt(v);
+  $('accts').innerHTML='<table><tr><th>Konto</th><th class="n">Bokfört (A)</th><th class="n">varav reversals</th><th class="n">Avräknat (B)</th><th class="n">varav avgifter</th><th class="n">Saldo</th><th class="n">Avvikelser</th><th class="n">Omatchade A/B</th></tr>'+
+    res.accounts.map(a=>`<tr><td>${a.account||'–'}</td><td class="n">${nf(a.totalA)}</td><td class="n">${nf(a.reversals)}</td><td class="n">${nf(a.totalB)}</td><td class="n">${nf(a.avgifterB)}</td><td class="n" style="color:var(${Math.abs(a.saldo)<0.005?'--ok':'--bad'})">${nf(a.saldo)}</td><td class="n">${a.avvikelser}</td><td class="n">${a.omatchadA}/${a.omatchadB}</td></tr>`).join('')+'</table>';
   const tabs=[['avvikelse','Avvikelser'],['matchad_osaker','Osäkra'],['omatchadA','Omatchade intäkter'],['omatchadB','Omatchad bank'],['matchad','Matchade'],['alla','Alla matcher']];
   $('tabs').innerHTML=tabs.map(([v,l])=>`<button data-v="${v}" class="${v===view?'on':''}">${l}</button>`).join('');
   $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{view=b.dataset.v;render()});
   const ms=f=>res.matches.filter(f);
-  const mrow=m=>`<tr><td><span class="tag ${m.status}">${LABEL[m.status]}</span></td><td>${m.rule}</td><td>${m.a.map(x=>x.ref).join(', ')}</td><td>${m.b.map(x=>x.ref).join(', ')}</td><td class="n">${fmt(m.sumA)}</td><td class="n">${fmt(m.sumB)}</td><td class="n">${fmt(m.diff)}</td></tr>`;
-  const mhead='<tr><th>Status</th><th>Regel</th><th>Intäkter (A)</th><th>Bank (B)</th><th class="n">Summa A</th><th class="n">Summa B</th><th class="n">Diff</th></tr>';
-  const urow=t=>x=>`<tr><td><span class="tag omatchad">Omatchad</span></td><td>${x.ref}</td><td>${x.date}</td><td class="n">${fmt(x.amount)}</td><td>${x.currency}</td></tr>`;
-  const uhead='<tr><th>Status</th><th>Referens</th><th>Datum</th><th class="n">Belopp</th><th>Valuta</th></tr>';
+  const mrow=m=>`<tr><td><span class="tag ${m.status}">${LABEL[m.status]}</span></td><td>${m.account||'–'}</td><td>${m.rule}</td><td>${m.a.map(x=>x.ref).join(', ')}</td><td>${m.b.map(x=>x.ref).join(', ')}</td><td class="n">${fmt(m.sumA)}</td><td class="n">${fmt(m.sumB)}</td><td class="n">${fmt(m.diff)}</td></tr>`;
+  const mhead='<tr><th>Status</th><th>Konto</th><th>Regel</th><th>Intäkter (A)</th><th>Bank (B)</th><th class="n">Summa A</th><th class="n">Summa B</th><th class="n">Diff</th></tr>';
+  const urow=t=>x=>`<tr><td><span class="tag omatchad">Omatchad</span></td><td>${x.account||'–'}</td><td>${x.ref}</td><td>${x.date}</td><td class="n">${fmt(x.amount)}</td><td>${x.currency}</td></tr>`;
+  const uhead='<tr><th>Status</th><th>Konto</th><th>Referens</th><th>Datum</th><th class="n">Belopp</th><th>Valuta</th></tr>';
   let h;
   if(view==='omatchadA')h=uhead+res.unmatchedA.map(urow()).join('');
   else if(view==='omatchadB')h=uhead+res.unmatchedB.map(urow()).join('');

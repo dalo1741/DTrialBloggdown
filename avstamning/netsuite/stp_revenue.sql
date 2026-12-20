@@ -1,16 +1,20 @@
--- EXEMPEL: anpassa konto, transaktionstyp och fält till era STP-intäkter.
--- {from} och {to} ersätts av servern (validerade YYYY-MM-DD). Behåll ORDER BY på unik nyckel.
+-- Sida A: bokförd försäljning på clearingkonton = DEBET clearing (kredit intäkt, debet clearing),
+-- netto efter reversals (debet - kredit). Transaktioner som berör bank eller avgiftskonto räknas
+-- som avräkning (sida B) och exkluderas här.
+-- ANPASSA: bankkonto (1930) och avgiftskonto (6570), samt fältet för utbetalnings-/settlementref.
 SELECT
-  t.id            AS id,
-  t.tranid        AS ref,
-  t.custbody_payout_ref AS payoutref,   -- ANPASSA: fält som kopplar intäkt till utbetalning
-  t.trandate      AS datum,
-  tl.netamount * -1 AS belopp,
-  BUILTIN.DF(t.currency) AS valuta
+  t.id                       AS id,
+  t.tranid                   AS ref,
+  t.custbody_payout_ref      AS payoutref,      -- ANPASSA: batch-/settlement-ID från inlösaren
+  t.trandate                 AS datum,
+  a.acctnumber               AS konto,
+  (NVL(tal.debit,0) - NVL(tal.credit,0)) AS belopp,
+  BUILTIN.DF(t.currency)     AS valuta
 FROM transaction t
-JOIN transactionline tl ON tl.transaction = t.id
-JOIN account a ON a.id = tl.account
-WHERE a.acctnumber = '3522'              -- ANPASSA: intäktskonto
+JOIN transactionaccountingline tal ON tal.transaction = t.id AND tal.posting = 'T'
+JOIN account a ON a.id = tal.account
+WHERE a.acctnumber IN ('1551','1552','1555','1556')
   AND t.trandate BETWEEN TO_DATE('{from}','YYYY-MM-DD') AND TO_DATE('{to}','YYYY-MM-DD')
-  AND tl.mainline = 'F'
-ORDER BY t.id
+  AND NOT EXISTS (SELECT 1 FROM transactionaccountingline x JOIN account xa ON xa.id = x.account
+                  WHERE x.transaction = t.id AND x.posting = 'T' AND xa.acctnumber IN ('1930','6570'))
+ORDER BY t.id, tal.account

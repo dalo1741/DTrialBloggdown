@@ -30,6 +30,16 @@ assert.equal(r.matches.length, 0);
 r = reconcile([mk('A1','a',10), mk('A2','b',10)], [mk('B1','c',10)]);
 assert.equal(r.matches.length, 1); assert.equal(r.unmatchedA.length, 1);
 
+// Betalning + avgift med samma ref summeras mot försäljning (per konto, reversal nettar)
+const { reconcileByAccount } = require('./engine');
+r = reconcileByAccount(
+  [mk('A1','s1',1000,{payoutRef:'P1',account:'1555'}), mk('A2','s2',-50,{payoutRef:'P1',account:'1555'}), mk('A3','s3',200,{payoutRef:'Q1',account:'1556'})],
+  [mk('B1','P1',930,{account:'1555',kind:'payment'}), mk('B2','P1',20,{account:'1555',kind:'fee'}), mk('B3','Q1',150,{account:'1556',kind:'payment'})]);
+assert.equal(r.accounts.length, 2);
+const a1555 = r.accounts.find(a => a.account === '1555'), a1556 = r.accounts.find(a => a.account === '1556');
+assert.equal(a1555.saldo, 0); assert.equal(a1555.reversals, -50); assert.equal(a1555.avgifterB, 20); assert.equal(a1555.avvikelser, 0);
+assert.equal(a1556.avvikelser, 1); assert.equal(r.summary.avvikelseBelopp, 50);
+
 // Exempeldata
 global.self = global; require('./sample');
 r = reconcile(SAMPLE.A, SAMPLE.B);

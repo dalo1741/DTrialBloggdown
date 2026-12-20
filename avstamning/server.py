@@ -32,6 +32,8 @@ def map_rows(rows, mp):
             "payoutRef": str(r.get(mp["payoutRef"], "") or "") if "payoutRef" in mp else "",
             "date": to_iso(r[mp["date"]]), "amount": float(r[mp["amount"]]),
             "currency": str(r.get(mp.get("currency", ""), "") or "SEK"),
+            "account": str(r.get(mp.get("account", ""), "") or ""),
+            "kind": str(r.get(mp.get("kind", ""), "") or ""),
         })
     return out
 
