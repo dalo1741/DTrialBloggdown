@@ -1,0 +1,603 @@
+acctnumber;fullname;accttype;id;isinactive;subsidiary
+1010;Development projects in progress;OthCurrAsset;230;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1012;Capitalized expenditure software;FixedAsset;330;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1013;Capitalized exp self dev software;FixedAsset;1153;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1018;Acc amortization self dev software;FixedAsset;331;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1019;Accumulated amortization software;FixedAsset;332;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1050;Trademarks;FixedAsset;333;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1059;Accumulated amortization trademarks;FixedAsset;335;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1060;Lease rights;FixedAsset;336;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1069;Accumulated amortization lease rights;FixedAsset;338;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1070;Goodwill;FixedAsset;339;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1079;Accumulated amortization goodwill;FixedAsset;341;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1210;Parking management system (PMS) equipment;FixedAsset;342;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1219;Accumulated depreciation PMS equipment;FixedAsset;343;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1220;Parking facility installations;FixedAsset;344;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1229;Accumulated depreciation parking facility installations;FixedAsset;345;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1232;Cost of improvements leased property;FixedAsset;346;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1239;Acc. depreciation cost of improvements leased property;FixedAsset;347;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1240;Vehicles;FixedAsset;348;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1249;Accumulated depreciation vehicles;FixedAsset;349;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1250;IT equipment;FixedAsset;350;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1259;Accumulated depreciation IT equipment;FixedAsset;351;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1280;Constructions in progress;OthCurrAsset;352;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1290;Office equipment;FixedAsset;942;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1291;Works of art and similar assets;FixedAsset;354;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1299;Accumulated depreciation office equipment;FixedAsset;355;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1310;Participations in group companies;OthAsset;356;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1318;Acc write-downs of shares in group companies;OthAsset;1370;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1370;Deferred tax asset;OthAsset;357;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1383;Long term deposits;OthAsset;358;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1385;Other long term receivables;OthAsset;359;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1386;Prepaid expenses (> 1 year);OthAsset;360;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1389;Accumulated write-downs other long term receivables;OthAsset;361;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1490;Inventory Asset;OthCurrAsset;213;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1491;Purchases Returned Not Credited;OthCurrAsset;124;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1510;Trade receivables Netsuite;AcctRec;122;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1511;Trade receivables IC;AcctRec;362;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1512;Trade receivables Svea S5;OthCurrAsset;363;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1513;Receivable LTP (Arvato);OthCurrAsset;364;F;3
+1514;Receivable ANPR (Arvato);OthCurrAsset;365;F;3
+1515;Receivable (Intrum);OthCurrAsset;943;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1516;Card invoicing;AcctRec;1503;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1518;Trade receivables Navision;OthCurrAsset;366;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1519;Pass through account AR;OthCurrAsset;367;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+152041;Customer refund in transit APS;Bank;932;F;2
+152042;Customer refund in transit AB;Bank;933;F;5
+152051;Customer refund in transit APN;Bank;1495;F;3
+152061;Customer refund in transit APF;Bank;934;F;4
+152141;Customer Payment Clearing APS;Bank;1253;F;2
+152142;Customer Payment Clearing AB;Bank;1254;F;5
+152151;Customer Payment Clearing APN;Bank;1264;F;3
+1529;Provision for doubtful trade receivables;OthCurrAsset;368;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1530;CF accrual (issued but not paid);OthCurrAsset;369;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1539;OBS account CF payments;OthCurrAsset;370;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1550;Clearing acccount coins;OthCurrAsset;371;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1551;Clearing account Visa/MC;OthCurrAsset;372;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1552;Clearing account AMEX;OthCurrAsset;373;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1553;Clearing account Mastercard;OthCurrAsset;374;F;3
+1554;Clearing account Bankaxept;OthCurrAsset;375;F;3
+1555;Clearing account Bambora;OthCurrAsset;376;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1556;Clearing account Adyen;OthCurrAsset;1513;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1559;Other credit card receivables;OthCurrAsset;377;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1560;Clearing account Circle K;OthCurrAsset;378;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1561;Clearing account Volvo;OthCurrAsset;379;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1562;Clearing account OKQ8;OthCurrAsset;380;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1563;Clearing account Preem;OthCurrAsset;381;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1564;Clearing account ST1/Hydro;OthCurrAsset;382;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1565;Clearing account Shell;OthCurrAsset;383;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1570;Clearing account Arvato;OthCurrAsset;384;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1571;Clearing account Swappaccess;OthCurrAsset;385;F;3
+1572;Clearing account EasyPark and Parkman;OthCurrAsset;386;F;3, 4
+1573;Clearing account Parklink;OthCurrAsset;387;F;3
+1612;Salary deductions;OthCurrAsset;388;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1615;Salary advances;OthCurrAsset;389;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1616;Lunch coupons;OthCurrAsset;390;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1619;Other receivables on employees;OthCurrAsset;391;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1630;Tax account;OthCurrAsset;392;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1660;Intercompany clearing account Aimo Park Group;OthCurrAsset;393;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1661;Intercompany clearing account Sumitomo Corporation;OthCurrAsset;394;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1680;Clearing account Mästerfaret;OthCurrAsset;395;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1685;Derivative asset;OthCurrAsset;1519;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1689;Other short term receivables;OthCurrAsset;1369;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1710;Prepaid costs rent;DeferExpense;224;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1711;Prepaid costs other;DeferExpense;396;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1780;Accrued LTP contract revenue;UnbilledRec;227;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1785;Accrued Corporate account revenue;UnbilledRec;1493;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1790;Other prepaid exenses (manual);OthCurrAsset;397;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1791;Other accrued income (manual);OthCurrAsset;398;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1792;Costs to be invoiced (manual);OthCurrAsset;1256;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1793;Other costs to be invoiced (manual);OthCurrAsset;1392;F;2, 3
+1910;Cash in Skidata terminals;OthCurrAsset;399;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+1911;Cash in Flowbird terminals;OthCurrAsset;400;F;3, 4
+1912;Cash in Microlog terminals;OthCurrAsset;401;F;3, 4
+1915;Petty cash;OthCurrAsset;402;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+192011;Nordea 1837493-4 AH;Bank;830;F;1
+192041;Nordea PG 554830-0 APS;Bank;1;F;2
+192042;Nordea 143044-6 AB;Bank;231;F;5
+192051;Nordea 16643 Main account APN;Bank;831;F;3
+192061;Nordea 853 Main account APF;Bank;832;F;4
+192141;Nordea 849307-4 Kreditkort APS;Bank;833;F;2
+192151;Nordea 16651 Customer APN;Bank;834;F;3
+192161;Nordea 46995 Control fees APF;Bank;835;F;4
+192241;Nordea 849308-2 Kontrollavgifter APS;Bank;836;F;2
+192251;Nordea 16678 Cards APN;Bank;837;F;3
+192261;Nordea 47001 Cards APF;Bank;838;F;4
+192341;Nordea 849309-0 Mynt APS;Bank;839;F;2
+192351;Nordea 16686 Cash APN;Bank;840;F;3
+192361;Nordea 51672 GTR APF;Bank;841;F;4
+192411;Nordea 11493003909 AH;Bank;1262;F;1
+192441;Nordea 849311-6 Kundinbetalningar APS;Bank;842;F;2
+192451;Nordea 04577 Tax APN;Bank;843;F;3
+192511;Nordea 1836902-5 EUR AH;Bank;844;F;1
+192541;Nordea 849312-4 EUR APS;Bank;845;F;2
+192551;Nordea 18412 APN;Bank;935;F;3
+192611;Nordea 1873863-3 NOK AH;Bank;1043;F;1
+192641;Nordea 855599-7 Klientmedel Skanska APS;Bank;846;F;2
+192741;Nordea APS Swish-kylen 1824921-9;Bank;847;F;2
+192841;Nordea 912709-3 APS;Bank;1044;F;2
+192941;Nordea 1951966-9 APS;Bank;1255;F;2
+193041;Nordea 211 56 86-4 APS;Bank;1375;F;2
+193141;Nordea 212 08 43-4 Swish APS;Bank;1387;F;2
+194051;SHB 8398.10.66211 APN AS Drift;Bank;850;F;3
+194061;SHB -620876 EUR Aimo Park Finland Oy;Bank;851;F;4
+194151;SHB 8398.10.66238 APN AS OCR;Bank;853;F;3
+194161;SHB -630636 EUR Aimo Park Finland Oy;Bank;854;F;4
+194251;SHB 8398.10.58863 APN AS PM-S;Bank;856;F;3
+194261;SHB -620843 EUR Aimo Park Finland Oy;Bank;857;F;4
+194351;SHB 8398.10.58898 APN AS PM-C;Bank;859;F;3
+194451;SHB 8398.10.66246 APN AS Cash;Bank;861;F;3
+194551;SHB 8398.10.66254 APN AS SKKV;Bank;863;F;3
+196041;GTR 912704-4 SEK APS;Bank;864;F;2
+196141;GTR 912705-1 NOK APS;Bank;865;F;2
+196241;GTR 912700-2 EUR APS;Bank;866;F;2
+196341;GCT 912696-2 SEK APS;Bank;867;F;2
+196441;GCT 912698-8 NOK APS;Bank;868;F;2
+196541;GCT 912694-7 EUR APS;Bank;869;F;2
+196641;Nordea APS -Swish Utbetalningar;Bank;1521;F;2
+1999;Currency exchange clearing account;OthCurrAsset;1143;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+199997;AR Open Customer Payments Migration SEK;Bank;1151;F;2
+199998;AR Open Customer Payments Migration NOK;Bank;1150;F;3
+199999;AR Open Customer Payments Migration EUR;Bank;1149;F;4
+2081;Share capital;Equity;403;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2082;Unregistered share capital;Equity;1511;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2086;Statutory reserve;Equity;404;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2089;Reserve for development costs;Equity;1252;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2091;Retained earnings;Equity;52;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2093;Shareholder contributions received;Equity;405;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2094;Invested unrestricted equity fund;Equity;406;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2095;Merger results;Equity;407;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2097;Share Premium Reserve;Equity;1373;F;1, 2, 5, 7, 9, 12
+2098;Net profit prior year;Equity;408;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2099;Net profit current year;Equity;409;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2110;Tax allocation reserve;LongTermLiab;410;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2150;Depreciation reserve;LongTermLiab;411;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2230;Provision for pensions and similar obligations;LongTermLiab;412;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2240;Provision for deferred taxes;LongTermLiab;413;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2290;Provisions for loss making contracts;LongTermLiab;870;F;3, 4
+2299;Other long-term provisions;LongTermLiab;414;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2399;Other long-term liability;LongTermLiab;1260;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2440;Trade payables Netsuite;AcctPay;114;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2441;Trade payables IC;AcctPay;415;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2442;Trade payables Navision;OthCurrLiab;416;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2448;Trade payables clearing payment;OthCurrLiab;223;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2449;Trade payables cash in transit;OthCurrLiab;417;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2512;Estimated income tax;OthCurrLiab;418;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2514;Estimated special payroll tax for pension costs;OthCurrLiab;419;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2518;F (business) tax paid;OthCurrLiab;420;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+26040;Output VAT on sales in Sweden;OthCurrLiab;109;F;1, 2, 5, 6, 11
+26050;Output VAT on sales in Norway;OthCurrLiab;217;F;3
+26060;Output VAT on Sales in Finland;OthCurrLiab;220;F;4
+26140;Suspended output VAT;OthCurrLiab;421;F;1, 2, 5, 6, 11
+26340;Input VAT debited Sweden;OthCurrAsset;110;F;1, 2, 5, 6, 11
+26350;Input VAT debited Norway;OthCurrAsset;218;F;3
+26360;Input VAT debited Finland;OthCurrAsset;221;F;4
+26440;Suspended input VAT;OthCurrAsset;422;F;1, 2, 5, 6, 11
+26640;VAT payable Sweden;OthCurrLiab;111;F;1, 2, 5, 6, 11
+26650;VAT payable Norway;OthCurrLiab;219;F;3
+26660;VAT Payable Finland;OthCurrLiab;222;F;4
+26940;AFAR VAT;OthCurrLiab;1266;F;2
+26950;Direct agreement VAT Norway;OthCurrLiab;1388;F;3
+2710;Personnel witholding tax;OthCurrLiab;423;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2731;Social charges;OthCurrLiab;424;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2750;Attachment of earnings;OthCurrLiab;425;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2751;Deduction of support payable;OthCurrLiab;426;F;3
+2752;Trade union dues payable;OthCurrLiab;427;F;3
+2753;Deduction of earnings payable;OthCurrLiab;428;F;3
+2793;Group insurance premiums;OthCurrLiab;429;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2814;Clearing account Aimo Park Mästerfaret;OthCurrLiab;432;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2815;Clearing account Hästen 21, 22 (Mästerfaret);OthCurrLiab;433;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2816;Clearing account Hästen 23 (Mästerfaret);OthCurrLiab;434;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2817;Clearing account KB Oxen Större 60 (Mästerfaret);OthCurrLiab;435;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2818;Clearing account City of Stockholm (Mästerfaret);OthCurrLiab;436;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2822;Travel claims employees;OthCurrLiab;437;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2830;Liability to LL operational contracts;OthCurrLiab;438;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2831;LL CF on surveillance contracts;OthCurrLiab;439;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2832;Invoiced LTP on behalf of landlord;OthCurrLiab;440;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2833;Liability to LL surveillance contracts;OthCurrLiab;936;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2834;Liability to LL AFAR contracts;OthCurrLiab;937;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2839;Clearing account LL other then rent contracts;OthCurrLiab;441;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2851;Payments received not identified;OthCurrLiab;442;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2852;Rejected outgoing payments;OthCurrLiab;443;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2853;Clearing account CF receivables;OthCurrLiab;444;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2854;Double paid CF;OthCurrLiab;445;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2855;CF payment received not identified;OthCurrLiab;446;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2856;Clearing account CF payable;OthCurrLiab;447;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2857;CF payment received not allocated in Svea P3;OthCurrLiab;448;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2858;Clearing account other;OthCurrLiab;449;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2859;Other non-allocated incoming payments;OthCurrLiab;1259;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2860;IC Cash Pool SEK Aimo Park Sweden AB;OthCurrLiab;871;F;1, 2, 7, 9
+2861;IC Cash Pool SEK Aimo Bevakning AB;OthCurrLiab;872;F;1, 2, 7, 9
+2862;IC Cash Pool SEK Aimo Holding AB;OthCurrLiab;873;F;1, 2, 7, 9
+2863;IC Cash Pool SEK SC Motors Sweden AB;OthCurrLiab;1374;F;1, 2, 7, 9
+2867;IC Cash Pool NOK AP Sweden SE;OthCurrLiab;875;F;1, 2, 7, 9
+2868;IC Cash Pool NOK AP Norway AS;OthCurrLiab;876;F;1, 2, 7, 9
+2869;IC Cash Pool NOK Aimo Holding AB;OthCurrLiab;945;F;1, 2, 7, 9
+2871;IC Cash Pool EUR AP Sweden AB;OthCurrLiab;877;F;1, 2, 7, 9
+2872;IC Cash Pool EUR AP Finland OY;OthCurrLiab;878;F;1, 2, 7, 9
+2873;IC Cash Pool EUR Aimo Holding AB;OthCurrLiab;879;F;1, 2, 7, 9
+2879;Other short term liability;OthCurrLiab;450;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2880;Tax grants received;OthCurrLiab;451;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2885;Derivative liability;OthCurrLiab;1520;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2893;Dividend to be paid;OthCurrLiab;1372;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2896;Deposits received, old systems;OthCurrLiab;1263;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2897;Deposits received access devices;OthCurrLiab;452;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2920;Accrued holiday pay;OthCurrLiab;453;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2931;Accrued calculated pension costs;OthCurrLiab;454;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2932;Accrued pension costs SPP, ITP;OthCurrLiab;455;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2933;Accrued pension costs AMF, SPP;OthCurrLiab;456;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2940;Accrued social charges holiday pay;OthCurrLiab;457;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2941;Accrued unemployment insurance;OthCurrLiab;458;F;4
+2942;Accrued workers' compensations insurance;OthCurrLiab;459;F;4
+2970;Deferred Revenue (via journal voucher);DeferRevenue;1269;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2971;Prepaid subscription income;DeferRevenue;226;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2972;Prepaid income;DeferRevenue;460;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2973;Other deferred income (manual);OthCurrLiab;461;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2980;Accrued rent costs;OthCurrLiab;462;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2986;Clearing account LL rent contracts;OthCurrLiab;463;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2987;Accrued Surveillance fee;OthCurrLiab;464;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2990;Other accrued expenses (manual);OthCurrLiab;465;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+2991;Other accrued expenses (manual) : [AP] accrual;OthCurrLiab;1516;F;2
+2992;Other accrued expenses (manual) : [Payroll] accrual;OthCurrLiab;1517;F;2
+2993;Other accrued expenses (manual) : [IT] accrual;OthCurrLiab;1518;F;2
+3000;STP revenues;Income;54;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3001;STP deductions;Income;466;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3005;STP deductions rent;Income;1376;F;3
+3006;Counter account STP deductions rent;Income;1377;F;3
+3090;STP revenues operational contracts;Income;467;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3092;Reversal STP revenues operational contracts;Income;938;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3099;STP revenue not incl in RC;Income;946;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3100;LTP Gross Revenue;Income;468;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3101;LTP Discount;Income;469;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3105;LTP deductions rent;Income;1378;F;3
+3106;Counter account LTP deductions rent;Income;1379;F;3
+3190;LTP Gross Revenue Operational Contracts;Income;470;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3191;LTP discount operational contract;Income;471;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3192;Reversal LTP revenues operational contracts;Income;939;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3199;LTP revenue not incl in RC;Income;947;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3200;CF revenue;Income;472;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3202;Change in CF accrual;Income;473;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3205;CF deductions rent;Income;1380;F;3
+3206;Counter account CF deductions rent;Income;1381;F;3
+3290;CF revenue operational contracts;Income;474;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3292;Reversal CF revenues operational contracts;Income;940;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3299;CF revenue not incl in RC;Income;948;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3300;Fixed rental income;Income;475;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3301;Variable rental income;Income;476;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3400;Fixed management fee;Income;477;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3401;Variable management fee;Income;478;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3402;Invoiced hours;Income;479;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3403;Invoiced CFs;Income;480;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3413;Mästerfaret Driftsbidrag Oxen;OthIncome;1382;F;11
+3414;Mästerfaret Driftsbidrag Sthlms kommun;OthIncome;1383;F;11
+3415;Mästerfaret Driftsbidrag Hästen 21;OthIncome;1384;F;11
+3416;Mästerfaret Driftsbidrag Hästen 22;OthIncome;1385;F;11
+3417;Mästerfaret Driftsbidrag Hästen 23;OthIncome;1386;F;11
+3450;EV Regulatory Credits (EV Tickets);OthIncome;1514;F;2, 3, 4, 5, 6, 7
+3500;Invoiced signage costs;Income;481;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3502;Other invoiced costs;Income;108;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3503;EV charging fee from landlords;Income;482;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3504;Digital permit fee;Income;483;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3505;Paper permit fee;Income;484;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3506;Digital platform fee;Income;485;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3507;Sale of entrance and passage cards;Income;486;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3510;Corporate Account User Fees;Income;1502;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3520;Sale of administration services;Income;487;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3521;Sale of technical services;Income;488;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3522;EV Charging, services;Income;1504;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3530;EV charging variable fee;Income;1393;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3531;EV charging fixed fee;Income;1394;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3532;EV deduction;Income;1395;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3533;EV charging variable fee operational contracts;Income;1396;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3534;EV charging fixed fee operational contracts;Income;1397;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3535;Reversal EV variable fee operational contract (NO+FI);Income;1398;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3536;Reversal EV  fixed fee operational contract (NO+FI);Income;1399;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3539;EV charging not incl in RC;Income;1400;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3590;Recharged sinage costs;Income;489;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3591;Recharged scarp car costs;Income;490;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3592;Recharged other invoiced costs;Income;491;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3599;Discount entrance and passage cards;Income;1508;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3600;Invoice fee;Income;492;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3601;Reminder fee;Income;493;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3602;Booking fee;Income;494;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3603;Intercompany services;Income;495;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3605;Reduction transaction fee operational contracts;Income;496;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3607;Revenue from collector;Income;497;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3608;Advertisement revenue;Income;498;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3611;Expensed deposits;Income;499;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3612;Sale of scrap;Income;500;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3851;Own work capitalized cost IT consultant;OthIncome;1389;F;1, 2, 7, 9
+3852;Own work capitalized cost temp emp;OthIncome;1390;F;1, 2, 7, 9
+3870;Own work capitalized cost personnel;OthIncome;1496;F;1, 2, 7, 9
+3871;Own work capitalized cost IC personnel;OthIncome;1498;F;1, 2, 7, 9
+3910;Compensation from landlords;Income;501;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3920;Bonus from supplier;Income;502;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3940;Approval Facilitation Revenue;OthIncome;1515;F;2
+3955;Tilläggsprodukter;OthIncome;1506;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3970;Profit from sale of asset;OthIncome;503;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3971;Norway - Profit from sale of asset;OthIncome;1510;F;3
+3988;Grants and other benefits received related to personnel;OthIncome;504;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3990;Other revenue;OthIncome;505;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3991;Discount of other fees;OthIncome;1509;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3994;Insurance claims;OthIncome;506;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3997;Sick pay compensation;OthIncome;507;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+3999;Rounding differences;OthExpense;1144;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4000;Rent parking facilities;COGS;214;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4001;Rent reduction;COGS;509;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4002;Transaction cost deduction;COGS;510;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4003;Adjustment rent prior year;COGS;511;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4004;Fee to surveillance company;COGS;512;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4005;Surveillance fee;COGS;513;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4006;EV-charging fee to landlord;COGS;1401;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4090;Operational contract fee STP;COGS;514;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4091;Operational contract fee LTP;COGS;515;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4092;Operational contract fee CF;COGS;516;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4093;Operational contract fee EV variable (SE);COGS;1402;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4094;Operational contract fee EV fixed (SE);COGS;1403;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4100;Repair and maintenance parking facility;COGS;517;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4101;Repair and maintenance gates;COGS;518;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4102;Painting cost parking spaces;COGS;519;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4103;Purchase and repair of signs;COGS;520;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4104;Consumables parking facility;COGS;521;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4105;Repair and maintenance pay and display machines;COGS;522;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4106;Repair and maintenance barrier systems;COGS;523;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4107;Repair and maintenance ANPR;COGS;524;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4108;Repair and maintenance light and electric;COGS;525;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4109;Repair and maintenance other parking equipment;COGS;526;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4111;Scrap car handling costs;COGS;527;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4112;Leasing parking equipment;COGS;528;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4114;CF rolls;COGS;529;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4115;Signage fee parking facility;COGS;530;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4121;Tickets;COGS;531;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4122;Parking discs;COGS;532;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4150;Sinage costs to be recharged;COGS;533;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4151;Scarp car costs to be recharged;COGS;534;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4152;Other invoiced costs to be recharged;COGS;535;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4153;EV Charging, services costs to be recharged;COGS;1505;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4190;Other costs parking facility;COGS;536;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4200;Electricity, heating and water in parking facility;COGS;537;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4300;Property tax parking facility;COGS;538;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4401;Cleaning parking facility;COGS;539;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4402;Snow clearing parking facility;COGS;540;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4500;Alarms and surveillance parking facility;COGS;541;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4501;Fire protection parking facility;COGS;542;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4900;Transaction fee;COGS;543;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4904;Cash handling costs;COGS;544;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4905;Administrative fee pay and display machines;COGS;545;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4906;Other transaction fees;COGS;546;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+4910;Inventory adjustments;COGS;941;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5010;Office rent;Expense;58;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5012;Office parking rent;Expense;547;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5013;Rent reduction office;Expense;548;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5014;Property tax office;Expense;549;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5020;Electricity, heating, water costs offices;Expense;550;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5060;Cleaning office;Expense;551;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5065;Repair and maintenance office;Expense;552;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5222;Leasing of office equipment;Expense;553;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5230;IT rented equipment;Expense;554;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5411;IT purchase/lease computers and accessories;Expense;555;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5412;IT purchase/lease phones and accessories;Expense;556;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5415;Tools and equipment;Expense;557;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5422;IT licenses;Expense;558;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5429;IT consumables;Expense;559;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5480;Clothes;Expense;560;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5490;Office consumables;Expense;561;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5520;IT repair and maintenance;Expense;562;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5610;Leasing vehicles;Expense;563;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5611;Fuel vehicles;Expense;564;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5612;Charging vehicles;Expense;880;F;3, 4
+5613;Congestion charges;Expense;565;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5614;Insurance vehicles;Expense;881;F;3, 4
+5615;Damage and excess costs vehicles;Expense;566;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5616;Other vehicle costs;Expense;567;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5811;Flight travel costs;Expense;568;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5812;Train travel costs;Expense;569;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5813;Taxi, bus and other public transportation;Expense;570;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5831;Food and lodging, domestic;Expense;571;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5832;Food and lodging, international;Expense;572;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5833;Food during travel;Expense;882;F;3, 4
+5890;Other travel expenses;Expense;573;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5910;Advertising;Expense;574;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5930;Printing material advertisement;Expense;575;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5940;Exhibition costs;Expense;576;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5951;Marketing gifts;Expense;577;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5970;Homepage and SEO;Expense;578;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5980;Sponsoring;Expense;579;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5982;Market survey;Expense;580;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5984;Marketing campaigns;Expense;581;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5987;Digital marketing;Expense;582;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+5990;Other advertisement costs;Expense;583;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6060;Other credit sale costs;Expense;584;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6071;Representation, tax deductable;Expense;585;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6072;Representation, non-tax deductable;Expense;586;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6090;Other sales costs;Expense;587;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6150;Printing material permits;Expense;588;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6151;Printing material office;Expense;589;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6199;Other office related costs;Expense;590;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6210;IT telecommunication;Expense;591;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6230;IT fixed data communication;Expense;592;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6231;IT mobile data communication parking equipment;Expense;593;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6232;IT mobile data communication PDA;Expense;594;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6250;Postage;Expense;595;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6251;Shipping;Expense;596;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6311;Company insurance;Expense;597;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6320;Compensation to customer;Expense;598;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6350;Confirmed bad debtor;Expense;599;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6353;Anticipated bad debtor;Expense;600;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6354;Provision loss-making contracts;Expense;883;F;3, 4
+6370;Alarms and surveillance office;Expense;601;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6371;Fire protection office;Expense;602;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6417;IC overhead charges by Sumitomo Corporation;Expense;603;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6418;IC shared services IT;Expense;604;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6419;IC shared services other;Expense;605;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6420;Audit fee;Expense;606;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6543;Credit information costs;Expense;607;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6544;IT consultancy;Expense;608;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6545;IT hosting services;Expense;609;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6549;Transitional services agreement Q-Park BV;Expense;610;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6551;Tax consultancy cost;Expense;611;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6552;Other consultancy cost;Expense;612;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6560;Fee parking associations;Expense;613;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6580;Lawyer and trial costs;Expense;614;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6581;Legal consultancy cost;Expense;615;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6590;Outsourced services;Expense;1497;F;1, 2, 3, 4, 5, 7, 9, 12
+6800;Temporary employees;Expense;616;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6901;Conferences;Expense;617;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6971;Newspapers and magazines;Expense;618;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6972;Literature;Expense;619;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6981;Association costs tax deductable;Expense;620;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6982;Association costs non-tax deductable;Expense;621;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6991;Other external costs tax deductable;Expense;622;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6992;Other external costs non-tax deductable;Expense;623;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6993;Gift, tax deductable;Expense;624;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+6999;Received invoices (suspense account);Expense;625;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7011;Wages blue-collar employees;Expense;626;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7017;Severance pay blue-collar employees;Expense;627;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7018;Gross wages deduction blue-collar employees;Expense;628;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7019;Accrued pay blue-collar employees;Expense;629;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7050;Overtime pay blue-collar employees;Expense;630;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7051;Compensation pay inconvenient working hours blue-collar empl;Expense;631;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7081;Sick pay blue-collar employees;Expense;632;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7082;Holiday pay blue-collar employees;Expense;633;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7086;Holiday bonus blue-collar employees;Expense;634;F;4
+7087;Annual leave allowances blue-collar employees;Expense;635;F;4
+7089;Other wages blue-collar employees;Expense;636;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7090;Change in holiday pay liability blue-collar employees;Expense;637;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7211;Salaries white-collar employees;Expense;638;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7212;Restructuring costs;Expense;639;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7213;Accrued bonus to employees;Expense;640;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7214;Sales commission to employees;Expense;641;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7215;Bonus to employees;Expense;642;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7217;Severance pay white-collar employees;Expense;643;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7218;Gross salary deductions white-collar employees;Expense;644;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7219;Accrued pay white-collar employees;Expense;645;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7231;Net salary;Expense;1257;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7240;Directors remuneration;Expense;1258;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7250;Overtime pay white-collar employees;Expense;646;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7251;Compensation pay inconvenient working hours white-collar emp;Expense;647;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7281;Sick pay white-collar employees;Expense;648;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7285;Holiday pay white-collar employees;Expense;649;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7286;Holiday bonus white-collar employees;Expense;650;F;4
+7287;Annual leave allowances white-collar employees;Expense;651;F;4
+7288;Other pay white-collar employees;Expense;652;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7291;Change in holiday pay liability white-collar employees;Expense;653;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7321;Subsistence allowance tax exempt;Expense;654;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7322;Subsistence allowance taxable;Expense;655;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7323;Subsistence allowance tax exempt abroad;Expense;656;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7324;Subsistence allowance taxable abroad;Expense;657;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7330;Fixed car allowance;Expense;884;F;3, 4
+7331;Mileage allowance tax exempt;Expense;658;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7332;Mileage allowance taxable;Expense;659;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7360;Benefit free car;Expense;885;F;3, 4
+7361;Counteraccount benefit free car;Expense;660;F;3
+7362;Benefit free phone and internet;Expense;886;F;3, 4
+7363;Counteraccount benefit free phone and internet;Expense;661;F;3
+7364;Benefit congestion charges;Expense;662;F;3
+7365;Counter account benefit congestion charges;Expense;663;F;3
+7366;Benefit free newspaper;Expense;664;F;3
+7367;Counteracoount benefit free newspaper;Expense;665;F;3
+7368;Benefit personnel insurance;Expense;666;F;3
+7369;Counter account benefit personnel insurance;Expense;667;F;3
+7370;Basis social charges pension premium;Expense;668;F;3
+7371;Counter account basis social charges pension premium;Expense;669;F;3
+7372;Benefit meal;Expense;670;F;4
+7373;Benefits other;Expense;671;F;3, 4
+7379;Counter account benefits;Expense;672;F;3, 4
+7380;Costs subsidized meals;Expense;673;F;3
+7381;Deduction subsidized meals;Expense;674;F;3
+7382;Costs of free or subsidized meals;Expense;675;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7390;Other cash remuneration and benefits in kind;Expense;676;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7393;Training allowance;Expense;677;F;3
+7411;Collective pension insurance premiums;Expense;678;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7412;Pension Insurance Premium;Expense;679;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7413;Tax non-deductible pension insurance premiums;Expense;680;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7418;Change in valuation of pension insurance;Expense;681;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7419;Accrued pension insurances;Expense;682;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7460;Pension Payments;Expense;683;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7490;Other pension costs;Expense;684;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7491;Pension, empl contribution;Expense;1265;F;4
+7510;Social charges blue-collar employees;Expense;685;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7511;Social charges white-collar employees;Expense;686;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7518;Social charges accrued wages and salaries;Expense;687;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7519;Social charges holiday pay liability;Expense;688;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7530;Special payroll tax;Expense;689;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7550;Yield tax on pension funds;Expense;690;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7560;Sick pay compensation (expense);Expense;691;F;3
+7561;Counter account sick pay compensation;Expense;692;F;3
+7562;Grants and other benefits received related to personnel(Exp);Expense;693;F;3
+7570;Labor market insurance premiums;Expense;694;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7571;Severance pay scheme;Expense;695;F;3
+7572;Worker pay scheme;Expense;696;F;3
+7573;Unemployment insurance, employee;Expense;697;F;4
+7574;Unemployment insurance, company;Expense;698;F;4
+7610;Training and education;Expense;699;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7621;Health care tax deductible;Expense;700;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7622;Health care tax non-deductible;Expense;701;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7631;Personnel entertainment tax deductible;Expense;702;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7632;Personnel entertainment tax non-deductible;Expense;703;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7691;Staff recruitment costs;Expense;704;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7697;Leisure activities;Expense;705;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7699;Other personnel costs;Expense;706;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7711;Impairment intangible assets;Expense;707;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7739;Impairment tangible assets;Expense;708;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7811;Amortization software;Expense;709;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7812;Amortization self dev software;Expense;1152;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7815;Amortization trademark;Expense;710;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7816;Amortization leased contracts;Expense;711;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7817;Amortization goodwill;Expense;712;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7831;Depreciation PMS equipment;Expense;713;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7832;Depreciation other parking assets;Expense;714;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7833;Depreciation improvements leased prop;Expense;715;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7834;Depreciation vehicles;Expense;716;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7835;Depreciation IT equipment;Expense;717;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7836;Depreciation office equipment;Expense;718;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+7970;Loss from sale of asset;OthExpense;719;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8010;Dividends on participation in group companies;OthIncome;1268;F;1, 2, 7, 9, 12
+8022;Proceeds from sale of participa­tions in subsidiaries;OthExpense;1507;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8070;Write-down of shares in group companies;OthExpense;1371;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8226;Change in pension insurance capital;OthIncome;720;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8312;Interest accounts receivable;OthIncome;721;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8314;Interest tax account;OthIncome;722;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8319;Other interest income;OthIncome;723;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8331;Foreign exchange rate gain;OthExpense;1499;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8336;Foreign exchange rate loss;OthExpense;1500;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8360;Interest income cash pool;OthIncome;726;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8421;Interest costs;OthExpense;727;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8423;Interest costs taxes and fees;OthExpense;728;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8450;Late payment fees;OthExpense;729;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8460;Interest expense cash pool;OthExpense;730;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8493;Bank costs;OthExpense;731;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8494;Bank guarantee cost;OthExpense;1512;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8811;Provision tax allocation reserves;OthExpense;732;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8819;Release tax allocation reserves;OthExpense;733;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8830;Received group contributions;OthExpense;734;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8831;Sent group contributions;OthExpense;735;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8892;Allocated dividend;OthExpense;736;F;3
+8910;Corporate income tax;OthExpense;738;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8920;Tax corrections prior year;OthExpense;739;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8940;Deferred income tax;OthExpense;1261;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+8999;Result for the year;Expense;1267;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+9000;Cumulative Translation Adjustment;Equity;112;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+9001;Opening Balance;Equity;53;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+98331;old_Foreign exchange rate gain;OthExpense;1145;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+98336;old_Foreign exchange rate loss;OthExpense;1147;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+NS01;Unrealized Matching Gain/Loss;OthExpense;1146;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+NS02;Revenue Arrangement;NonPosting;228;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+NS03;IC Netting Clearing Account;OthCurrAsset;930;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+NS04;Cumulative Translation Adjustment-Elimination;Equity;931;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T151;Advances Paid;OthCurrAsset;121;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T152;Inventory In Transit;OthCurrAsset;216;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T153;Undeposited Funds;OthCurrAsset;125;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T171;Accumulated Depreciation;DeferExpense;225;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T281;Accrued Purchases;OthCurrLiab;115;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T284;Refunds Payable;OthCurrLiab;126;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T291;Deferred Revenue Clearing;DeferRevenue;229;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T990;{#Vendor Return Authorizations#};NonPosting;123;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T991;Estimates;NonPosting;117;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T992;Opportunities;NonPosting;127;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T993;Purchase Orders;NonPosting;118;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T994;Return Authorizations;NonPosting;116;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T996;Sales Orders;NonPosting;119;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T997;Transfer Orders;NonPosting;215;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T998;Unapproved Customer Payments;NonPosting;113;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12
+T999;Unapproved Expense Reports;NonPosting;120;F;1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12

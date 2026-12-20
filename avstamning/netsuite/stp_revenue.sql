@@ -1,7 +1,7 @@
 -- Sida A: bokförd försäljning på clearingkonton = DEBET clearing (kredit intäkt, debet clearing),
 -- netto efter reversals (debet - kredit). Transaktioner som berör bank eller avgiftskonto räknas
 -- som avräkning (sida B) och exkluderas här.
--- ANPASSA: bankkonto (19141) och avgiftskonto (4900), samt fältet för utbetalnings-/settlementref.
+-- Bank = kontotyp Bank med kontonummer 19xxxx (exkl. 1999xx migration). Avgiftskonto = 4900. ANPASSA fältet för utbetalnings-/settlementref.
 SELECT
   t.id                       AS id,
   t.tranid                   AS ref,
@@ -16,5 +16,5 @@ JOIN account a ON a.id = tal.account
 WHERE a.acctnumber IN ('1551','1552','1555','1556')
   AND t.trandate BETWEEN TO_DATE('{from}','YYYY-MM-DD') AND TO_DATE('{to}','YYYY-MM-DD')
   AND NOT EXISTS (SELECT 1 FROM transactionaccountingline x JOIN account xa ON xa.id = x.account
-                  WHERE x.transaction = t.id AND x.posting = 'T' AND xa.acctnumber IN ('19141','4900'))
+                  WHERE x.transaction = t.id AND x.posting = 'T' AND ((xa.accttype = 'Bank' AND xa.acctnumber LIKE '19%' AND xa.acctnumber NOT LIKE '1999%') OR xa.acctnumber = '4900'))
 ORDER BY t.id, tal.account
