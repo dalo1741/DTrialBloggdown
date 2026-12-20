@@ -26,10 +26,15 @@ th{font-size:12px;color:var(--mut);font-weight:600}td.n,th.n{text-align:right;fo
 <p>All matchning körs lokalt i webbläsaren. Ingen data skickas vidare.</p></header>
 <main>
 <section class="card">
-  <div class="tabs" id="srcTabs"><button data-s="sample" class="on">Exempeldata</button><button data-s="csv">Filer (CSV)</button><button data-s="api">API</button></div>
+  <div class="tabs" id="srcTabs"><button data-s="sample" class="on">Exempeldata</button><button data-s="csv">Filer (CSV)</button><button data-s="ns">NetSuite + bankfil</button><button data-s="api">API</button></div>
   <div id="src-csv" class="hide"><div class="row">
     <label>Intäkter (A) – kolumner: id;ref;payoutref;datum;belopp;valuta<input type="file" id="fA" accept=".csv,.txt"></label>
     <label>Bank/utbetalning (B) – kolumner: id;ref;datum;belopp;valuta<input type="file" id="fB" accept=".csv,.txt"></label></div></div>
+  <div id="src-ns" class="hide"><div class="row">
+    <label>Från datum<input type="date" id="nsFrom" value="2026-11-01"></label>
+    <label>Till datum<input type="date" id="nsTo" value="2026-11-30"></label>
+    <label>Bank/utbetalning (B) – CSV<input type="file" id="nsB" accept=".csv,.txt"></label></div>
+    <p class="hint">Intäkter hämtas från NetSuite via <code>python server.py</code> (nycklar i .env). Fråga: <code>netsuite/stp_revenue.sql</code>, fältmappning: <code>netsuite/mapping.json</code>.</p></div>
   <div id="src-api" class="hide"><div class="row">
     <label>URL intäkter<input id="uA" size="40" placeholder="https://…/revenue"></label>
     <label>URL bank<input id="uB" size="40" placeholder="https://…/bank"></label></div>
@@ -54,12 +59,16 @@ const LABEL={matchad:'Matchad',matchad_avgift:'Matchad (avgift)',matchad_osaker:
 let src='sample',res=null,view='avvikelse';
 document.querySelectorAll('#srcTabs button').forEach(b=>b.onclick=()=>{src=b.dataset.s;
   document.querySelectorAll('#srcTabs button').forEach(x=>x.classList.toggle('on',x===b));
-  $('src-csv').classList.toggle('hide',src!=='csv');$('src-api').classList.toggle('hide',src!=='api');});
+  $('src-csv').classList.toggle('hide',src!=='csv');$('src-api').classList.toggle('hide',src!=='api');$('src-ns').classList.toggle('hide',src!=='ns');});
 const readFile=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsText(f)});
 async function load(){
   if(src==='sample')return SAMPLE;
   if(src==='csv'){if(!$('fA').files[0]||!$('fB').files[0])throw new Error('Välj båda filerna');
     return Adapters.fromCSV(await readFile($('fA').files[0]),await readFile($('fB').files[0]));}
+  if(src==='ns'){if(!$('nsB').files[0])throw new Error('Välj bankfil (B)');
+    const r=await fetch(`/api/netsuite/revenue?from=${$('nsFrom').value}&to=${$('nsTo').value}`);
+    const j=await r.json();if(j.error)throw new Error(j.error);
+    return {A:j.A,B:Adapters.fromCSV('id;ref;datum;belopp;valuta\n',await readFile($('nsB').files[0])).B};}
   return Adapters.fromAPI({revenueUrl:$('uA').value,bankUrl:$('uB').value});
 }
 $('run').onclick=async()=>{try{
